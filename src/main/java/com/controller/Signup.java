@@ -48,6 +48,7 @@ public class Signup extends HttpServlet {
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+//		hello
 		doGet(request, response);
 		String name=request.getParameter("name");
 		String ageStr=request.getParameter("age");
